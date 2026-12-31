@@ -1,0 +1,59 @@
+{
+  "AdsManager": {
+    "ShowAds": true,
+    "ShowDropAds": false,
+    "ShowCpaAds": false,
+    "MediationProvider": "huawei",
+    "InterstitialEvery": 3,
+    "BannerAds": "mediation",
+    "InterstitialAds": "mediation",
+    "NativeAds": "mediation",
+    "RewardAds": "mediation",
+    "HuaweiAppId": "10000000",
+    "HuaweiBannerId": "testw6vs28auh3",
+    "HuaweiInterstitialId": "testb4znbuh3n2",
+    "HuaweiRewardedId": "testx9vz23au9h",
+    "HuaweiNativeId": "testn238zauv9",
+    "NicheLinks": [
+      "https://wallpapercave.com/one-piece-dark-mobile-wallpapers",
+      "https://wallpapercave.com/dark-anime-4k-phone-wallpapers",
+      "https://wallpapercave.com/anime-dark-girl-phone-wallpapers",
+      "https://wallpapercave.com/dark-aesthetic-anime-phone-wallpapers",
+      "https://wallpapercave.com/4k-dark-anime-phone-wallpapers"
+    ]
+  },
+  "MoreApps": [
+    {
+      "AppName": "Pokémon TCG Pocket",
+      "AppIcon": "https://play-lh.googleusercontent.com/CMYCz0j2Dowf_VUybvX00u5TGGkAJp2pGMrYxJcp85L91kou9fGICYcWnb8Pyr1xcQ",
+      "AppPackgeName": "jp.pokemon.pokemontcgp"
+    }
+  ],
+  "AppControl": {
+    "ShowUpdate": false,
+    "UpdateLink": "https://appgallery.huawei.com/#/app/C123456789",
+    "UpdateVersion": 3,
+    "ShowMockupData": false,
+    "UpdateFromAmazon": false,
+    "ShowCategories": true
+  },
+  "CpaAds": {
+    "CpaCode": "bnc00",
+    "CpaAds": [
+      {
+        "CpaImage": "https://img.global.news.samsung.com/ph/wp-content/uploads/2023/06/Galaxy-A-Series-Featuring-5G-Performance.jpg",
+        "CpaVideo": "",
+        "Show": 0,
+        "CpaLink": "https://samsung.com"
+      }
+    ]
+  },
+  "DropAds": [
+    {
+      "DropImage": "https://classicpolos.com/cdn/shop/files/cp-web-banner-activewear-sfw.jpg?v=1707381191",
+      "DropVideo": "",
+      "Show": 0,
+      "DropLink": "https://classicpolos.com"
+    }
+  ]
+}
